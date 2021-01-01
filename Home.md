@@ -52,6 +52,7 @@ As a result of these issues, I have chosen to provide the 64-bit support by crea
 * quaterniond
 * RigidTransformD
 * PlaneD
+* MinMaxAABBD
 
 In addition to these types, I have added all of the associated mathematical function support (Euler, rotations, translations, bitwise operations, etc), as well as the associated type conversion support. This includes the ability to directly convert from 32-bit variants to 64-bit variants (and the reverse where it makes sense). I have also added 64-bit integer support to the random number generator.
 
