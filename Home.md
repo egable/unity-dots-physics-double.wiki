@@ -58,6 +58,9 @@ In addition to these types, I have added all of the associated mathematical func
 
 I have also not only added 64-bit integer support to the random number generator, I have completely rewritten nearly every function to fix numerous issues. The core PRNG algorithm has been changed to [XORSHIRO256++](http://prng.di.unimi.it/#shootout). All of the max-bounded random generation functions have been fixed to correctly generate uniform random distributions in the range of [0, max), including all possible bounds-constrained integer values for both 32-bit and 64-bit integers, regardless of the choice of max value. Additionally, the range generation functions have been fixed to correctly generate uniform random distributions between the specified min and max values. Previously, these bounds-constrained functions not only did not produce uniform random distributions, but they also did not even generate all possible values within the specified range. In addition, edge case issues have been resolved throughout the remaining functions.
 
+Current Git Statistics
+
+- com.unity.mathematics :: 26,212 insertions; 117 deletions; 67 files changed
 
 
 
