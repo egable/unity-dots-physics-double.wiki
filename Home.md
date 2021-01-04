@@ -20,7 +20,11 @@ Unity's lack of support for double precision physics touches many different pack
 
 In addition, the many structs used by the system have fixed-type data members specified directly as int, uint, float, and their vector and matrix variants. This presents an issue when adding 64-bit support as it either requires adding additional 64-bit data members to those structs which go unused when you use them as 32-bit structs or it requires the 32-bit data members to go unused when using them as 64-bit structs. Changing the structs and math functions to generics not only would break compatibility with existing code in your project, it would not provide an effective and efficient way to specify the use of all of the appropriate 32-bit or 64-bit data variants used throughout the methods.
 
-As a result of these issues, I have chosen to provide the 64-bit support by creating new variants of the different types throughout the code while preserving the 32-bit variants in their original form. Luckily, a lot of the double-types were present already. The following types have been added to the com.unity.mathematics package:
+As a result of these issues, I have chosen to provide the 64-bit support by creating new variants of the different types throughout the code while preserving the 32-bit variants in their original form. Luckily, a lot of the double-types were present already.
+
+## Changes to Com.Unity.Mathematics
+
+The following types have been added to the com.unity.mathematics package:
 
 * long
 * long2
@@ -58,7 +62,7 @@ In addition to these types, I have added all of the associated mathematical func
 
 I have also not only added 64-bit integer support to the random number generator, I have completely rewritten nearly every function to fix numerous issues. The core PRNG algorithm has been changed to [XORSHIRO256++](http://prng.di.unimi.it/#shootout). All of the max-bounded random generation functions have been fixed to correctly generate uniform random distributions in the range of [0, max), including all possible bounds-constrained integer values for both 32-bit and 64-bit integers, regardless of the choice of max value. Additionally, the range generation functions have been fixed to correctly generate uniform random distributions between the specified min and max values. Previously, these bounds-constrained functions not only did not produce uniform random distributions, but they also did not even generate all possible values within the specified range. In addition, edge case issues have been resolved throughout the remaining functions.
 
-Current Git Statistics
+## Current Git Statistics
 
 - com.unity.mathematics :: 26,212 insertions; 117 deletions; 67 files changed
 
