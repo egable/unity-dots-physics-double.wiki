@@ -62,6 +62,22 @@ In addition to these types, I have added all of the associated mathematical func
 
 I have also not only added 64-bit integer support to the random number generator, I have completely rewritten nearly every function to fix numerous issues. The core PRNG algorithm has been changed to [XOSHIRO256++](http://prng.di.unimi.it/#shootout). All of the max-bounded random generation functions have been fixed to correctly generate uniform random distributions in the range of [0, max), including all possible bounds-constrained integer values for both 32-bit and 64-bit integers, regardless of the choice of max value. Additionally, the range generation functions have been fixed to correctly generate uniform random distributions between the specified min and max values. Previously, these bounds-constrained functions not only did not produce uniform random distributions, but they also did not even generate all possible values within the specified range. In addition, edge case issues have been resolved throughout the remaining functions.
 
+## Incompatibility / Code Breaking Changes
+
+I tried to keep code breaking to a minimum, but in some cases it makes sense to require minor code modifications. I have attempted to document any cases of which I am aware from my own usage of the new packages.
+
+### Math.Random
+
+Anywhere you utilize Math.Random and store the state of the random number generator, you will need to switch from `uint` to `ulong4`. Additionally, if you are performing boolean comparisons against the state, you will want to modify those to make use of functions like math.all() and math.any().
+
+### Implicit Conversion Errors
+
+Because there are now `long`, `long2`, `long3`, `long4`, `ulong`, `ulong2`, `ulong3`, and `ulong4`, you may now receive errors about missing implicit conversions between these types and their previous `int`-based counter-types. Similarly, you may receive them between `float` and `double` types.
+
+### Ambiguous Functions
+
+Again, as a result of the newly added types, you may now receive errors about your use of specific methods being ambiguous as it may not be possible for the compiler to automatically determine whether your code refers to an `int2` or a `long2`. This same issue exists for all new `long`, `ulong`, and `double` types and functions. In these cases, you may need to place a type hint on the invocation or specify numbers with a suffix which denotes the intended bit-length of the value.
+
 ## Current Git Statistics
 
 - com.unity.mathematics :: 26,212 insertions; 117 deletions; 67 files changed
