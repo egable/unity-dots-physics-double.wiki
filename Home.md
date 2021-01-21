@@ -20,7 +20,7 @@ Unity's lack of support for double precision physics touches many different pack
 
 In addition, the many structs used by the system have fixed-type data members specified directly as int, uint, float, and their vector and matrix variants. This presents an issue when adding 64-bit support as it either requires adding additional 64-bit data members to those structs which go unused when you use them as 32-bit structs or it requires the 32-bit data members to go unused when using them as 64-bit structs. Changing the structs and math functions to generics not only would break compatibility with existing code in your project, it would not provide an effective and efficient way to specify the use of all of the appropriate 32-bit or 64-bit data variants used throughout the methods.
 
-As a result of these issues, I have chosen to provide the 64-bit support by creating new variants of the different types throughout the code while preserving the 32-bit variants in their original form. Luckily, a lot of the double-types were present already.
+As a result of these issues, I have chosen to provide the 64-bit support by creating new variants of the different types throughout the code while preserving the 32-bit variants in their original form. Luckily, the Mathematics package already provided a lot of the double-types. Unfortunately, the Physics package does not provide any.
 
 ## Changes to Com.Unity.Mathematics
 
