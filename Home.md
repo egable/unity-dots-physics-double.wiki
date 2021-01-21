@@ -80,7 +80,8 @@ Again, as a result of the newly added types, you may now receive errors about yo
 
 ## Current Git Statistics
 
-- com.unity.mathematics :: 26,212 insertions; 117 deletions; 67 files changed
+- com.unity.mathematics ::  67 files changed, 26359 insertions(+), 136 deletions(-)
+- com.unity.physics     ::  51 files changed, 10089 insertions(+), 45 deletions(-)
 
 
 
