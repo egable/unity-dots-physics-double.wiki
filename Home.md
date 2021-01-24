@@ -66,15 +66,51 @@ I have also not only added 64-bit integer support to the random number generator
 
 The following items have been added to com.unity.physics:
 
+* Extra double-based physics math functions
 * AabbD
 * DoubleRange
 * FourTransposedAabbsD
 * FourTransposedPointsD
-* Extra double-based physics math functions
 * MTransformD
 * PlaneD
 * CompoundCollierD
+* ConvexHullGenerationParametersD
 * ConvexColliderD
+* CylinderColliderD
+* BoxGeometryD
+* BoxColliderD
+* CapsuleGeometryD
+* CapsuleColliderD
+* IColliderD
+* IConvexColliderD
+* ICompositeColliderD
+* ILeafeColliderCollectorD
+* ColliderD
+* ChildColliderD
+* MeshColliderD
+* SphereGeometryD
+* SphereColliderD
+* TerrainColliderD
+* TerrainD
+* PolygonColliderD
+* BoundingVolumeHierarchyBuilderD
+* BoundingVolumeHierarchyD
+* ConvexHullBuilderD
+* ConvexHullD
+* MeshBuilderD
+* MeshD
+* IQueryResultD
+* QueryContextD
+* ICollectorD
+* AnyHitCollectorD
+* ClosestHitCollectorD
+* AllHitsCollectorD
+* ICollidableD
+* QueryWrappersD
+* ColliderCastInputD
+* ColliderCastHitD
+* ColliderCastQueriesD
+* ConvexConvexDistanceQueriesD
 
 
 ## Incompatibility / Code Breaking Changes
