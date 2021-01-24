@@ -111,6 +111,24 @@ The following items have been added to com.unity.physics:
 * ColliderCastHitD
 * ColliderCastQueriesD
 * ConvexConvexDistanceQueriesD
+* ConvexConvexManifoldQueriesD
+* PointDistanceInputD
+* ColliderDistanceInputD
+* DistanceHitD
+* DistanceQueriesD
+* ContactHeaderD
+* ContactPointD
+* ManifoldQueriesD
+* OverlapAabbInputD
+* OverlapAabbHitD
+* OverlapQueriesD
+* RayD
+* RaycastInputD
+* RaycastHitD
+* RaycastQueriesD
+* RigidBodyD
+* BroadphaseD
+* CollisionWorldD
 
 
 ## Incompatibility / Code Breaking Changes
