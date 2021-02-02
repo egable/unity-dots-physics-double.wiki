@@ -3,3 +3,9 @@ If you would like to gain access to this code for use in your own projects, plea
 I do provide paid support, and will entertain custom updates as part of that paid support. So, even if I don't plan on supporting a particular Unity package release, I may still do it given appropriate compensation for my time.
 
 This is still very much an unfinished work in progress. I will not be providing any guarantee of any kind of support in using the code, outside my paid support option. However, if you have any meaningful code contributions to make, I am very much open to discussing them with you and am always open to review pull requests to the repositories.
+
+You can contact me on my game development Discord server: https://discord.gg/PUEUJqZ
+
+Contacting me on this Discord server is the most reliable means of reaching me. Other methods of contact may be ignored or go unnoticed.
+
+Also, keep in mind that once this collection of packages is in a more final and tested state, I will bring the collection to the Unity Asset Store. However, it will be placed there at a higher price than the current $200 offer. It will follow the same "per Unity year-release" pricing structure and anyone purchasing from me directly before it lands on the asset store will maintain their access to the git repos according to which release(s) they have purchased. Anyone buying from the asset store once it lands there will also receive access to the git repos. 
