@@ -2,13 +2,11 @@
 
 Welcome to the wiki for the Unity DOTS Physics overhaul project to provide double-precision floating point support!
 
-This project is a personal undertaking to implement full double floating point support into the new Unity DOTS framework. It includes enhancements to numerous DOTS packages, but especially to com.unity.mathematics and com.unity.physics to support double-based transforms and associated operations across the full spectrum of geometric types and associated mathematical operations.
+This project is a personal undertaking primarily to implement double precision floating point support into the new Unity DOTS framework. I would like to add support for Decimal, Quad, and Arbitrary precision, as well, but double-precision is my current focus. This project includes enhancements to numerous DOTS packages, but especially to com.unity.mathematics and com.unity.physics to support double-based transforms and associated operations across the full spectrum of geometric types and associated mathematical operations.
 
 You can contact me on my game development Discord server: https://discord.gg/PUEUJqZ
 
 Contacting me on this Discord server is the most reliable means of reaching me. Other methods of contact may be ignored or go unnoticed.
-
-Also, keep in mind that once this collection of packages is in a more final and tested state, I will bring the collection to the Unity Asset Store. However, it will be placed there at a higher price than the current $200 offer. It will follow the same "per Unity year-release" pricing structure and anyone purchasing from me directly before it lands on the asset store will maintain their access to the git repos according to which release(s) they have purchased. Anyone buying from the asset store once it lands there will also receive access to the git repos. 
 
 # Overview of Changes
 
